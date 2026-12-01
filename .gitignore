@@ -1,0 +1,13 @@
+build/
+x/
+*.d64
+*.prg
+__pycache__/
+*.pyc
+# songs and lyrics are never committed
+*.MUS
+*.STR
+*.WDS
+*.mus
+*.str
+*.wds
